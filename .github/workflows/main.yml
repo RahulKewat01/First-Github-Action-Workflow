@@ -1,0 +1,14 @@
+name: Rahul
+
+on:
+ push:
+     branches: [main]
+
+jobs:
+  demo:
+      runs-on: ubantu latest
+      
+  steps:
+     - name: Greetings
+       run: echo "hellow from Rahul"
+     
